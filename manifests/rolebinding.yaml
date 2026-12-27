@@ -1,0 +1,19 @@
+apiVersion: rbac.authorization.k8s.io/v1
+kind: RoleBinding
+metadata:
+  annotations:
+    kubectl.kubernetes.io/last-applied-configuration: |
+      {"apiVersion":"rbac.authorization.k8s.io/v1","kind":"RoleBinding","metadata":{"annotations":{},"name":"read-pods-binding","namespace":"game-2048"},"roleRef":{"apiGroup":"rbac.authorization.k8s.io","kind":"Role","name":"pod-reader-role"},"subjects":[{"kind":"ServiceAccount","name":"dev-viewer","namespace":"game-2048"}]}
+  creationTimestamp: "2026-12-27T11:33:11Z"
+  name: read-pods-binding
+  namespace: game-2048
+  resourceVersion: "37381"
+  uid: de6e8992-d0cb-4cc8-b2a1-0e3fd66c7294
+roleRef:
+  apiGroup: rbac.authorization.k8s.io
+  kind: Role
+  name: pod-reader-role
+subjects:
+- kind: ServiceAccount
+  name: dev-viewer
+  namespace: game-2048
