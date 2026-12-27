@@ -1,5 +1,8 @@
 # End-to-End AWS EKS Serverless Deployment with ALB Ingress & Kubernetes RBAC
 
+<img width="1591" height="995" alt="image" src="https://github.com/user-attachments/assets/6293c81b-7a11-4091-9f5c-6d3d618db71d" />
+
+
 ![AWS EKS](https://shields.io)
 ![Kubernetes](https://shields.io)
 ![Helm](https://shields.io)
