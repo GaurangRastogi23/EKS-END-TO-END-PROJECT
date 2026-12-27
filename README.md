@@ -13,6 +13,13 @@
 
 
 
+
+<img width="1104" height="566" alt="image" src="https://github.com/user-attachments/assets/d8c2f2ba-62f1-4d9f-8e91-fd04da4bad42" />
+
+
+
+
+
 ## Project Overview
 This repository demonstrates an **end-to-end production-style deployment on Amazon EKS using AWS Fargate (serverless compute)**. The project covers provisioning an EKS cluster from scratch, configuring IAM OIDC and IRSA (IAM Roles for Service Accounts), deploying the **AWS Load Balancer Controller** via Helm to expose an application through an **AWS Application Load Balancer (ALB)**, troubleshooting container image/runtime issues, and enforcing **Zero-Trust Security using Namespace- and Cluster-level Kubernetes RBAC**.
 
