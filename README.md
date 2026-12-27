@@ -5,10 +5,11 @@
 
 ---------------------------------------------------------------------------------------------------------------------------------------
 
-# Architecture
+## Architecture
 
 
-<img width="1338" height="724" alt="image" src="https://github.com/user-attachments/assets/cb6b289f-5807-4ed2-918e-878309af2d84" />
+<img width="1344" height="756" alt="image_8f95c3a0" src="https://github.com/user-attachments/assets/c7983f6f-68c2-46e9-a0a3-0914f06165a5" />
+
 
 
 
