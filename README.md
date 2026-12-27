@@ -3,10 +3,14 @@
 <img width="1591" height="995" alt="image" src="https://github.com/user-attachments/assets/6293c81b-7a11-4091-9f5c-6d3d618db71d" />
 
 
-![AWS EKS](https://shields.io)
-![Kubernetes](https://shields.io)
-![Helm](https://shields.io)
-![RBAC](https://shields.io)
+---------------------------------------------------------------------------------------------------------------------------------------
+
+# Architecture
+
+
+<img width="1338" height="724" alt="image" src="https://github.com/user-attachments/assets/cb6b289f-5807-4ed2-918e-878309af2d84" />
+
+
 
 ## Project Overview
 This repository demonstrates an **end-to-end production-style deployment on Amazon EKS using AWS Fargate (serverless compute)**. The project covers provisioning an EKS cluster from scratch, configuring IAM OIDC and IRSA (IAM Roles for Service Accounts), deploying the **AWS Load Balancer Controller** via Helm to expose an application through an **AWS Application Load Balancer (ALB)**, troubleshooting container image/runtime issues, and enforcing **Zero-Trust Security using Namespace- and Cluster-level Kubernetes RBAC**.
